@@ -1,0 +1,35 @@
+﻿<!doctype html>
+<html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Шаурма на Углу — Сочи</title><link rel="stylesheet" href="style.css">
+<body>
+<header><nav>
+<a class="brand" href="#"><svg viewBox="0 0 48 54" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"><g transform="rotate(18 24 27)"><path d="M7 16h34l-6 33H13zM10 15C5 8 15 3 19 7Q25 -1 30 7Q40 4 38 16M10 27l30-10M12 37l26-9M19 48l17-7"/></g></svg>Шаурма<br>на Углу</a>
+<a class="link" href="#menu">Меню</a><a class="link" href="#contacts">Контакты</a>
+<button id="basket"><svg viewBox="0 0 24 24"><path d="M4 8h16l1 13H3zM8 10V6a4 4 0 0 1 8 0v4"/></svg>Корзина <b id="count">0</b></button></nav></header>
+<main><section class="hero">
+<div class="copy"><div class="meta"><svg viewBox="0 0 24 24"><path d="M20 10q0 5-8 12Q4 15 4 10a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>Сочи <i></i> 10:00 – 23:00</div>
+<div class="label">Уличный гриль Сочи</div><h1>Шаурма<br><em>на Углу</em></h1>
+<p>Мясо на углях, хрустящий лаваш и авторские соусы. Доставка по Сочи и самовывоз.</p>
+<div class="actions"><a class="cta" href="#menu">Собрать заказ <span>↓</span></a><button id="repeat">↻ Повторить прошлый заказ</button></div></div>
+<div class="photo" role="img" aria-label="Шаурма с курицей и свежими овощами"></div></section>
+<section id="menu"><div class="bar"><h2>Меню</h2><div id="tabs"></div></div><div id="cards"></div></section>
+<section id="contacts"><h2>Контакты</h2><div class="bar"><p>Сочи, ул. Навагинская, 9<br>10:00 – 23:00</p><a class="cta" href="https://yandex.ru/maps/?text=Сочи%20Навагинская%209" target="_blank" rel="noopener">На карте ↗</a></div></section>
+<footer>Учебный проект · Меню и цены приведены для примера. Отправка в Telegram вручную.</footer></main>
+<button id="float" hidden>Корзина <span id="sum"></span></button>
+<dialog id="custom" aria-labelledby="dish"><div class="bar"><h3 id="dish"></h3><button data-close aria-label="Закрыть">×</button></div>
+<form id="settings"><div id="variants"></div><button class="buy" id="add"></button></form></dialog>
+<dialog id="cart" aria-label="Корзина"><div class="bar"><h3>Корзина</h3><button data-close aria-label="Закрыть">×</button></div>
+<div id="items"></div>
+<form id="checkout" novalidate>
+<fieldset><legend>Как получить заказ?</legend>
+<label><input type="radio" name="mode" checked> Самовывоз · ул. Навагинская, 9</label>
+<label><input type="radio" name="mode" id="delivery"> Доставка по Сочи</label></fieldset>
+<label>Имя<input id="customer" required maxlength="70" pattern=".*\S.*" autocomplete="given-name" placeholder="Ваше имя"></label>
+<label id="destination" hidden>Адрес в Сочи<input id="address" maxlength="180" pattern=".*\S.*" placeholder="Улица, дом, квартира"></label>
+<label>Комментарий<textarea id="comment" placeholder="Например, позвоните у подъезда"></textarea></label><div class="row">Итого за блюда <strong id="total"></strong></div>
+<p id="fee" hidden>Стоимость доставки уточните у заведения.</p>
+<div class="submit"><button class="buy" id="order">Заказать</button><button id="copy" type="submit">Скопировать заказ</button></div>
+<small id="recipient"></small></form>
+<div id="result" hidden><p id="status" role="status"></p><textarea id="message" readonly aria-label="Текст заказа"></textarea></div></dialog>
+<dialog id="notice"><h3 id="note"></h3><div class="actions"><button data-close>Закрыть</button><button id="restore" class="buy">Заменить корзину</button></div></dialog>
+<script src="menu.js"></script><script src="app.js"></script></body></html>
